@@ -134,9 +134,9 @@
   - Test: `.env` git-ignored, `.env.example` placeholders only; JWT secret is a dev placeholder · Status: **done**
 - [x] **9.5 Existing SQL deliverables untouched**
   - Test: `database/*.sql` and existing `docs/SQL_*` files byte-identical to commit `d1ea9ec` · Status: **done**
-- [~] **9.6 Final commit & push to GitHub**
+- [x] **9.6 Final commit & push to GitHub**
   - Owner: AOV CHEASIN · Expected: one reviewable commit, token only in the push command (never in files/remotes)
-  - Test: `git status` clean after push · Status: **pending this session's push**
+  - Test: commit `d89d23f` pushed; `main` and `test_sql_host_with_railway` both at `d89d23f`; `git status` clean; secrets scan found no `.env` in the commit · Status: **done**
 
 ---
 
