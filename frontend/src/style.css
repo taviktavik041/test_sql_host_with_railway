@@ -1,0 +1,17 @@
+@import 'tailwindcss';
+
+/* Small global touches on top of Tailwind utilities. */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Seat map buttons keep a fixed square shape. */
+.seat-btn {
+  @apply flex h-11 w-11 items-center justify-center rounded-lg border text-sm font-semibold transition;
+}
+
+/* Shared form field style used by all pages (kept global so Tailwind v4
+   sees it in one place - @apply inside SFC scoped styles needs @reference). */
+.input {
+  @apply w-full rounded-lg border border-slate-300 px-3 py-2 text-sm text-slate-800 focus:border-emerald-500 focus:outline-none focus:ring-1 focus:ring-emerald-500;
+}
